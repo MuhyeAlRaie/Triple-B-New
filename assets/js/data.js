@@ -21,7 +21,7 @@ const RESTAURANT = {
 
 const CATEGORIES = [
     { id: "10000000-0000-0000-0000-000000000001", name_en: "Beef Burger",    name_ar: " برقر لحم",     image_url: "assets/images/categories/cat-beef-burger.png",    sort_order: 1 },
-    { id: "cb90272a-3928-4c48-a4c0-02215777e43e", name_en: "Chicken Burger", name_ar: " برقر لحم",     image_url: "assets/images/categories/cat-chicken-burger.png", sort_order: 2 },
+    { id: "cb90272a-3928-4c48-a4c0-02215777e43e", name_en: "Chicken Burger", name_ar: " برقر دجاج",     image_url: "assets/images/categories/cat-chicken-burger.png", sort_order: 2 },
     { id: "a04906af-e9e7-4a0e-93f6-bb02895551e8", name_en: "Appetizer",      name_ar: "مقبلات",        image_url: "assets/images/categories/cat-appetizer.png",      sort_order: 3 },
     { id: "10000000-0000-0000-0000-000000000002", name_en: "Side Order",     name_ar: "أطباق جانبية",  image_url: "assets/images/categories/cat-side-order.png",     sort_order: 4 },
     { id: "10000000-0000-0000-0000-000000000003", name_en: "Sauce",          name_ar: "صوص",           image_url: "assets/images/categories/cat-sauce.png",          sort_order: 5 },
