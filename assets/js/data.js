@@ -29,7 +29,7 @@ const CATEGORIES = [
 ];
 
 const ITEMS = [
-    { id: "001a977c-3cc7-4bda-99fa-aa111dc716c4", category_id: "10000000-0000-0000-0000-000000000001", sort: 1,
+    { id: "001a977c-3cc7-4bda-99fa-aa111dc716c4", category_id: "10000000-0000-0000-0000-000000000001", sort: 4,
       name_en: " PHILLY CHEESE", name_ar: " فيلي تشيز ", price: 32.00, calories: 282,
       ingredients: "PHILLY BEEF 90 g -CHEDDAR -MONTEREY JACK CHEESE - FRISH ONION - BELL PAPPER",
       ingredients_ar: "شرائح لحم الفلي  بلاك انجوس  90 غ - جبنة المنتري جاك - جبنة الشيدر - بصل - فلفل اخضر بار",
@@ -38,7 +38,7 @@ const ITEMS = [
       allergen_gluten: true, allergen_dairy: true, allergen_eggs: false, allergen_mustard: false, allergen_sesame: false, allergen_soybean: false, allergen_fish: false,
       activity_brisk_walking_minutes: 42 },
 
-    { id: "20000000-0000-0000-0000-000000000002", category_id: "10000000-0000-0000-0000-000000000001", sort: 2,
+    { id: "20000000-0000-0000-0000-000000000002", category_id: "10000000-0000-0000-0000-000000000001", sort: 3,
       name_en: "SMASH BURGER", name_ar: "سماش برقر ", price: 35.00, calories: 611,
       ingredients: "DOUBLE PATTIS SMASH BLACK ANGUS 100 g -  CHEDDAR -MONTEREY JACK CHEESE - FRISH ONION - TRIPLE-B SAUCE",
       ingredients_ar: "شريحتن لحم  سماش بلاك انجوس 100 غ -جبنة المنتري جاك -جبنة الشيدر - بصل طازج - تريبل بي صوص",
@@ -47,7 +47,7 @@ const ITEMS = [
       allergen_gluten: true, allergen_dairy: true, allergen_eggs: true, allergen_mustard: true, allergen_sesame: false, allergen_soybean: false, allergen_fish: false,
       activity_brisk_walking_minutes: 70 },
 
-    { id: "cf8f92c2-2d89-417f-895b-019079508458", category_id: "10000000-0000-0000-0000-000000000001", sort: 3,
+    { id: "cf8f92c2-2d89-417f-895b-019079508458", category_id: "10000000-0000-0000-0000-000000000001", sort: 2,
       name_en: "SMOKY BURGER ", name_ar: "سموكي  برقر ", price: 37.00, calories: 464,
       ingredients: "DOUBLE PATTIS BLACK ANGUS 110 g - CHEDDAR -MONTEREY JACK CHEESE -   SMOKY SAUCE  -  BUFFALO RANCH SAUCE",
       ingredients_ar: "شريحتين لحم  بلاك انجوس 110 غ -جبنة مونتري جاك - جبنة تشيدر - صوص سموكي - صوص البفلو رانش",
@@ -56,7 +56,7 @@ const ITEMS = [
       allergen_gluten: true, allergen_dairy: true, allergen_eggs: false, allergen_mustard: true, allergen_sesame: false, allergen_soybean: true, allergen_fish: false,
       activity_brisk_walking_minutes: 55 },
 
-    { id: "a2511b04-5d19-4959-b90a-dd647cb3e5f8", category_id: "10000000-0000-0000-0000-000000000001", sort: 4,
+    { id: "a2511b04-5d19-4959-b90a-dd647cb3e5f8", category_id: "10000000-0000-0000-0000-000000000001", sort: 1,
       name_en: "TRIPLE-B BURGER", name_ar: "تربل بي برقر ", price: 43.00, calories: 865,
       ingredients: "TRIPLE PATTY BLACK ANGUS 165 g -LETTUS - CHEDDAR-MONTEREY JACK CHEESE - CRISPY ONION -TRIPLE-B SAUCE",
       ingredients_ar: "ثلاث شرائح لحم  بلاك انوس  165 غ -خس امريكي - جبنة مونتري جاك -جبنة الشيدر -  حلقات البصل المقلي - تربيل بي صوص",
@@ -233,7 +233,7 @@ const ITEMS = [
       allergen_gluten: false, allergen_dairy: false, allergen_eggs: false, allergen_mustard: false, allergen_sesame: false, allergen_soybean: false, allergen_fish: false,
       activity_brisk_walking_minutes: 0 },
 
-    { id: "030e02fc-088b-4750-a5dc-7fc4118db83f", category_id: "10000000-0000-0000-0000-000000000004", sort: 25,
+    { id: "030e02fc-088b-4750-a5dc-7fc4118db83f", category_id: "10000000-0000-0000-0000-000000000004", sort: 27,
       name_en: "SPARKLING WATER ", name_ar: "مياه فوارة", price: 7.00, calories: 30,
       ingredients: "", ingredients_ar: "",
       image_url: "assets/images/items/sparkling-water.jpg",
@@ -249,7 +249,7 @@ const ITEMS = [
       allergen_gluten: false, allergen_dairy: false, allergen_eggs: false, allergen_mustard: false, allergen_sesame: false, allergen_soybean: false, allergen_fish: false,
       activity_brisk_walking_minutes: 0 },
 
-    { id: "c30fae4f-970e-4f4e-9851-283b085f4c08", category_id: "10000000-0000-0000-0000-000000000004", sort: 27,
+    { id: "c30fae4f-970e-4f4e-9851-283b085f4c08", category_id: "10000000-0000-0000-0000-000000000004", sort: 25,
       name_en: "SPRITE ZERO", name_ar: "سبرايت زيرو", price: 5.00, calories: 0,
       ingredients: "", ingredients_ar: "",
       image_url: "assets/images/items/sprite-zero.jpg",
